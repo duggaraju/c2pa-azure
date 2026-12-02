@@ -377,9 +377,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-s3"
-version = "1.162.0"
+version = "1.163.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ffd93a622eaef65d9dee213b1c8afb8b5d999aa2020fe1c9ba6a94ec5e973e4"
+checksum = "e9765cbe48081570df401ebc65cae8a9e32912fac5f4cf3c6bdb2547b8ecb62c"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -406,7 +406,7 @@ dependencies = [
  "lru",
  "percent-encoding",
  "regex-lite",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "tracing",
  "url",
 ]
@@ -525,7 +525,7 @@ dependencies = [
  "hmac",
  "http",
  "percent-encoding",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "time",
  "tracing",
 ]
@@ -558,7 +558,7 @@ dependencies = [
  "md-5",
  "pin-project-lite",
  "sha1 0.11.0",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "tracing",
 ]
 
@@ -1118,7 +1118,7 @@ dependencies = [
  "serde_json",
  "serde_with",
  "sha1 0.11.0",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "static-iref",
  "tempfile",
  "thiserror 2.0.21",
@@ -1150,7 +1150,7 @@ dependencies = [
  "log",
  "serde",
  "serde_json",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "tokio",
  "url",
 ]
@@ -1169,7 +1169,7 @@ dependencies = [
  "google-cloud-kms-v1",
  "log",
  "serde_json",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "tokio",
  "url",
 ]
@@ -1206,7 +1206,7 @@ dependencies = [
  "rand 0.8.8",
  "rsa",
  "serde",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "spki 0.7.3",
  "thiserror 2.0.21",
  "zeroize",
@@ -1920,7 +1920,7 @@ dependencies = [
  "curve25519-dalek 5.0.0",
  "ed25519 3.0.0",
  "serde",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "signature 3.0.0",
  "subtle",
  "zeroize",
@@ -2366,7 +2366,7 @@ dependencies = [
  "rustls-pki-types",
  "serde",
  "serde_json",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "thiserror 2.0.21",
  "time",
  "tokio",
@@ -2567,7 +2567,7 @@ dependencies = [
  "serde",
  "serde_json",
  "serde_with",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "thiserror 2.0.21",
  "tokio",
  "tokio-stream",
@@ -3413,7 +3413,7 @@ dependencies = [
  "rand 0.10.4",
  "rangemap",
  "rayon",
- "sha2 0.11.2",
+ "sha2 0.11.3",
  "stringprep",
  "thiserror 2.0.21",
  "weezl 0.2.1",
@@ -3763,7 +3763,7 @@ dependencies = [
  "elliptic-curve",
  "primefield",
  "primeorder",
- "sha2 0.11.2",
+ "sha2 0.11.3",
 ]
 
 [[package]]
@@ -3777,7 +3777,7 @@ dependencies = [
  "fiat-crypto 0.3.0",
  "primefield",
  "primeorder",
- "sha2 0.11.2",
+ "sha2 0.11.3",
 ]
 
 [[package]]
@@ -3791,7 +3791,7 @@ dependencies = [
  "elliptic-curve",
  "primefield",
  "primeorder",
- "sha2 0.11.2",
+ "sha2 0.11.3",
 ]
 
 [[package]]
@@ -4998,9 +4998,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.2"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
