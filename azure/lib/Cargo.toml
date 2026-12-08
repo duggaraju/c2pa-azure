@@ -29,7 +29,7 @@ rust_native_crypto = ["c2pa/rust_native_crypto"]
 async-trait = { workspace = true }
 cms = "0.2.3"
 bytes = "1.12.2"
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 serde = { version = "1.0.229", features = ["derive"] }
 envconfig = "0.11.1"
 sha2 = "0.11.2"
