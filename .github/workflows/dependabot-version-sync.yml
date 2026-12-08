@@ -61,7 +61,7 @@ jobs:
           C2PA_VERSION="${{ steps.c2pa.outputs.version }}"
           sed -i "/\[workspace\.package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION\"/" Cargo.toml
           sed -i "s/^c2pa = { version = \"[^\"]*\"/c2pa = { version = \"$C2PA_VERSION\"/" Cargo.toml
-          sed -i "/^\[package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION-preview\"/" lib/Cargo.toml
+          sed -i "/^\[package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION\"/" lib/Cargo.toml
           sed -i "s/^c2pa-azure = { version = \"[^\"]*\"/c2pa-azure = { version = \"$C2PA_VERSION\"/" lib/Cargo.toml
           sed -i -E \
             -e "s|(c2pa-rs )[0-9]+\.[0-9]+\.[0-9]+|\1$C2PA_VERSION|" \

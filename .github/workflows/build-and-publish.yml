@@ -71,9 +71,8 @@ jobs:
             exit 1
           fi
 
-          # c2pa-cloud is a preview that is released as a pre-release of the same version.
-          if [ "$CLOUD_VERSION" != "$PACKAGE_VERSION-preview" ]; then
-            echo "c2pa-cloud version $CLOUD_VERSION does not match $PACKAGE_VERSION-preview"
+          if [ "$CLOUD_VERSION" != "$PACKAGE_VERSION" ]; then
+            echo "c2pa-cloud version $CLOUD_VERSION does not match $PACKAGE_VERSION"
             exit 1
           fi
 

@@ -1,11 +1,10 @@
 [package]
 name = "c2pa-cloud"
-# Preview: published as a pre-release that tracks the workspace (c2pa-azure)
-# version. The release workflows keep this and the c2pa-azure requirement below
-# in sync, so keep the `-preview` suffix and the `version = ` layout.
-version = "0.92.5-preview"
+# The release workflows keep this version and the c2pa-azure requirement below
+# in sync with the workspace, so keep the `version = ` layout.
+version = "0.92.5"
 edition = "2024"
-description = "Preview: Rust helpers for issuing C2PA signatures with cloud signing services: Azure Trusted Signing, AWS KMS, and Google Cloud KMS."
+description = "Rust helpers for issuing C2PA signatures with cloud signing services: Azure Trusted Signing, AWS KMS, and Google Cloud KMS."
 repository = "https://github.com/duggaraju/c2pa-azure"
 documentation = "https://docs.rs/c2pa-cloud"
 keywords = ["c2pa", "azure", "aws", "gcp", "content-authenticity"]

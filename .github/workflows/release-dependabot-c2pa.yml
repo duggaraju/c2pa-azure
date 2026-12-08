@@ -76,7 +76,7 @@ jobs:
         run: |
           sed -i "/\[workspace\.package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION\"/" Cargo.toml
           sed -i "s/^c2pa = { version = \"[^\"]*\"/c2pa = { version = \"$C2PA_VERSION\"/" Cargo.toml
-          sed -i "/^\[package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION-preview\"/" lib/Cargo.toml
+          sed -i "/^\[package\]/,/^\[/s/^version = \".*\"/version = \"$C2PA_VERSION\"/" lib/Cargo.toml
           sed -i "s/^c2pa-azure = { version = \"[^\"]*\"/c2pa-azure = { version = \"$C2PA_VERSION\"/" lib/Cargo.toml
           sed -i -E \
             -e "s|(c2pa-rs )[0-9]+\.[0-9]+\.[0-9]+|\1$C2PA_VERSION|" \
@@ -110,8 +110,8 @@ jobs:
             exit 1
           fi
 
-          if [ "$CLOUD_VERSION" != "$C2PA_VERSION-preview" ]; then
-            echo "c2pa-cloud version $CLOUD_VERSION does not match $C2PA_VERSION-preview"
+          if [ "$CLOUD_VERSION" != "$C2PA_VERSION" ]; then
+            echo "c2pa-cloud version $CLOUD_VERSION does not match $C2PA_VERSION"
             exit 1
           fi
 

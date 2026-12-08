@@ -1156,7 +1156,7 @@ dependencies = [
 
 [[package]]
 name = "c2pa-cloud"
-version = "0.92.5-preview"
+version = "0.92.5"
 dependencies = [
  "async-trait",
  "aws-config",

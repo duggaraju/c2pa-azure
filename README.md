@@ -9,7 +9,7 @@ Rust libraries and examples for signing C2PA content credentials using Azure Tru
 The repository contains two crates:
 
 - **[`c2pa-azure`](azure/lib/README.md)**: the published Azure Trusted Signing crate. Existing users can continue using it without changes.
-- **[`c2pa-cloud`](lib/README.md)**: a preview multi-cloud crate, published as a pre-release (`<version>-preview`) alongside each `c2pa-azure` release. Its `azure` feature re-exports the same Azure signer from `c2pa-azure`; its `aws` and `gcp` features provide KMS signers.
+- **[`c2pa-cloud`](lib/README.md)**: a multi-cloud crate, published with the same version as `c2pa-azure`, without a pre-release suffix. Its `azure` feature re-exports the same Azure signer from `c2pa-azure`; its `aws` and `gcp` features provide KMS signers.
 
 ## Features
 
@@ -27,7 +27,7 @@ The repository contains two crates:
 | Path | Contents |
 |------|----------|
 | [azure/lib](azure/lib) | The published `c2pa-azure` crate (Azure Trusted Signing) |
-| [lib](lib) | `c2pa-cloud` (preview, published as `<version>-preview`): one crate with an Azure, AWS KMS or Google Cloud KMS signer per feature flag. See [lib/README.md](lib/README.md). |
+| [lib](lib) | `c2pa-cloud`: one crate with an Azure, AWS KMS or Google Cloud KMS signer per feature flag. See [lib/README.md](lib/README.md). |
 | [examples](examples) | Cloud-agnostic examples; the cloud is picked with the `azure` (default), `aws` or `gcp` feature |
 | [azure/deploy](azure/deploy), [aws/deploy](aws/deploy), [gcp/deploy](gcp/deploy) | Per-cloud hosting and deployment files for the examples |
 
@@ -43,7 +43,7 @@ The repository contains two crates:
 | `aws` | AWS KMS | Supplied by you (PEM) |
 | `gcp` | Google Cloud KMS / Cloud HSM | Supplied by you (PEM) |
 
-Build the preview crate from this workspace with a provider enabled:
+Build the multi-cloud crate from this workspace with a provider enabled:
 
 ```bash
 cargo build -p c2pa-cloud --features azure
