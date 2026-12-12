@@ -44,14 +44,14 @@ google-cloud-storage = "1.22.0"
 futures = "0.3.34"
 log = "0.4.35"
 tempfile = "3.27.0"
-tokio = { version = "1.54.1", features = [
+tokio = { version = "1.54.2", features = [
     "rt",
     "rt-multi-thread",
     "net",
     "macros",
     "io-util",
 ] }
-c2pa = { version = "0.92.6", features = [
+c2pa = { version = "0.92.8", features = [
     "add_thumbnails",
     "file_io",
     "fetch_remote_manifests",
