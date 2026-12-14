@@ -16,7 +16,7 @@ version = "0.92.8"
 [workspace.dependencies]
 anyhow = { version = "1.0.105", features = ["backtrace"] }
 async-trait = "0.1.92"
-aws-config = { version = "1.13.4", default-features = false, features = [
+aws-config = { version = "1.15.0", default-features = false, features = [
     "behavior-version-latest",
     "credentials-process",
     "default-https-client",
