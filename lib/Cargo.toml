@@ -33,7 +33,7 @@ log = { workspace = true }
 sha2 = { version = "0.11.3", optional = true }
 url = "2.5.9"
 
-c2pa-azure = { version = "0.92.5", path = "../azure/lib", default-features = false, optional = true }
+c2pa-azure = { version = "0.92.8", path = "../azure/lib", default-features = false, optional = true }
 aws-config = { workspace = true, optional = true }
 aws-sdk-kms = { workspace = true, optional = true }
 google-cloud-kms-v1 = { workspace = true, optional = true }
