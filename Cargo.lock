@@ -355,9 +355,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-kms"
-version = "1.136.0"
+version = "1.137.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c3da39940501e1f595a44ea539ea8c4ea48b949aa6d1a4d4dc0c7d22504b9db6"
+checksum = "16e101694d94c30d74974de7f2a1e3776cd06355f7f12007234a2809bae8d250"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -378,9 +378,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-s3"
-version = "1.165.0"
+version = "1.166.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "91d26dd3929e7ae497fdd189a29c64cfb7f55450fac26e4fc6863dbe1cb9299a"
+checksum = "925a9726e5fe902890ff1932e68528a178cea0076bd8a87c68208682c3ffc057"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -414,9 +414,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-sqs"
-version = "1.125.0"
+version = "1.126.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e0e967049afb96b01cc2c602118d61d8db5aa526b481239829735aedd2218215"
+checksum = "59ca57592368c30afbe020baf4c577f9a65a757f30da8d099144af09e877cadc"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -1455,7 +1455,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dec64a10a1f3012c9950a1759c99e09444a61087441a9b1ced0039c21365f859"
 dependencies = [
  "cfg-if",
- "cpufeatures 0.3.1",
+ "cpufeatures 0.2.17",
  "proptest",
  "serde_core",
 ]
@@ -2302,18 +2302,18 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-auth"
-version = "1.19.0"
+version = "1.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76c32ec5fc751fadaad12f9d135ac1e2672d28fa84190319d654c99075699b22"
+checksum = "1ef43ddb4282a429a9fc5b7da70f24448325577cc3e4c69a1e629c656178d9ea"
 dependencies = [
  "async-trait",
+ "base16ct",
  "base64 0.23.1",
  "bytes",
  "google-cloud-gax",
- "hex",
  "hmac",
  "http",
- "jiff 0.2.46",
+ "jiff 1.0.3",
  "reqwest 0.13.5",
  "rustc_version",
  "rustls",
@@ -2329,9 +2329,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-gax"
-version = "1.15.0"
+version = "1.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc64ee071c0d22cb68662b454f1bea5424506cafeaddc51260fbc585bac1d29d"
+checksum = "d302c5034590de1a471bc2b62983e58086321805eec9a11298206d73c66cecc2"
 dependencies = [
  "bytes",
  "futures",
@@ -2349,9 +2349,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-gax-internal"
-version = "0.7.22"
+version = "0.7.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a289ddad42a31682034b6359b1837cd2b529487491ae64dc4e9930a9d0152f2"
+checksum = "4b3e0c5c7e3dd78ef342c5374adc74a381be2448c2026b15bc028198ef6088b7"
 dependencies = [
  "bytes",
  "futures",
@@ -2389,9 +2389,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-iam-v1"
-version = "1.13.0"
+version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "48f0895fa7b7bd70629ae58daaa962677e93a72c251b2f297bc058a035940821"
+checksum = "0289f0bb2ebe508707e51331e2e12e1ce049b04caad52759e564abceccfb0c76"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2407,9 +2407,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-kms-v1"
-version = "1.17.0"
+version = "1.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "34db069b85509c3baa79ffad7ef83010418ba7bbf3dfaf1fc325ef9cd688c386"
+checksum = "ef3861192850bdba09587c9aeb3e635e7eec0325cd655f6a003ee41aa2747e09"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2428,9 +2428,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-location"
-version = "1.12.0"
+version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0c01fde700ea72005d09d5c37e6837fa9460f2ec6b20a147db46c248b63b4519"
+checksum = "6971f7e249403d393f359ad008f1aa51bf991534085339514a109310c292751e"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2445,9 +2445,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-longrunning"
-version = "1.14.0"
+version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e8ea252eee22a4e2187025ea6789c682a0d791a9748ea99de2abec3026a32cb4"
+checksum = "92d65464e5b1657e08a1ac84226bb662373b913cd3ad2ce56a4f8ae34ea94963"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2492,11 +2492,12 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-storage"
-version = "1.22.0"
+version = "1.23.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c214db1087a270e413b9aee0adfd4fc31da9916bb72bb4421cb7916c936f1b13"
+checksum = "bbc39bfef349f6fc89ec1e4aa011c56f55841102c22f7c6a0ca2a48aa3f73567"
 dependencies = [
  "async-trait",
+ "base16ct",
  "base64 0.23.1",
  "bytes",
  "crc32c",
@@ -2510,10 +2511,9 @@ dependencies = [
  "google-cloud-rpc",
  "google-cloud-type",
  "google-cloud-wkt",
- "hex",
  "http",
  "http-body",
- "jiff 0.2.46",
+ "jiff 1.0.3",
  "md5",
  "percent-encoding",
  "prost",
@@ -2545,9 +2545,9 @@ dependencies = [
 
 [[package]]
 name = "google-cloud-wkt"
-version = "1.11.0"
+version = "1.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75d00ec306dbc2cf7adf222409ec22515c39308124e3d357ecb163ffa61172ba"
+checksum = "c37348f4c007108d36b3829e46d0fe167285bb92f59bb124fb66b22b8586f3bb"
 dependencies = [
  "base64 0.23.1",
  "bytes",
@@ -3081,15 +3081,6 @@ name = "itertools"
 version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "413ee7dfc52ee1a4949ceeb7dbc8a33f2d6c088194d9f922fb8318faf1f01186"
-dependencies = [
- "either",
-]
-
-[[package]]
-name = "itertools"
-version = "0.15.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
 dependencies = [
  "either",
 ]
@@ -4034,7 +4025,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1ad9c5423459fa2f729b8d9235fab810aa29628b171467744fc86d21460ad70d"
 dependencies = [
  "anyhow",
- "itertools 0.15.0",
+ "itertools",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -4321,7 +4312,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ac6b7d207ad810df71b46ef90916dbb71fe366e0ad58a62e737fe6098525684c"
 dependencies = [
  "either",
- "itertools 0.13.0",
+ "itertools",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
