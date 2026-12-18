@@ -1,15 +1,15 @@
 name: Release Dependabot c2pa Update
 
 on:
-  pull_request_target:
-    types:
-      - closed
+  push:
+    branches: [main]
     paths:
       - "Cargo.toml"
       - "Cargo.lock"
 
 permissions:
   contents: write
+  pull-requests: read
 
 concurrency:
   group: release-dependabot-c2pa
@@ -17,23 +17,38 @@ concurrency:
 
 jobs:
   create-tag:
-    if: github.event.pull_request.merged == true && github.event.pull_request.user.login == 'dependabot[bot]'
+    if: github.event.created == false && github.event.deleted == false && github.event.forced == false
     runs-on: ubuntu-26.04
     outputs:
       created: ${{ steps.tag.outputs.created }}
       release_tag: ${{ steps.release.outputs.release_tag }}
     steps:
+      - name: Identify merged Dependabot PR
+        id: pr
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { data: pulls } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
+              ...context.repo, commit_sha: context.sha
+            });
+            return pulls.some(pr =>
+              pr.user.login === 'dependabot[bot]' && pr.merged_at &&
+              pr.base.ref === 'main' && pr.merge_commit_sha === context.sha
+            );
+
       - name: Checkout base branch
+        if: steps.pr.outputs.result == 'true'
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.ref }}
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Determine release version
+        if: steps.pr.outputs.result == 'true'
         id: release
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          MERGE_SHA: ${{ github.event.pull_request.merge_commit_sha }}
+          BASE_SHA: ${{ github.event.before }}
+          MERGE_SHA: ${{ github.sha }}
         run: |
           # Read the resolved version from Cargo.lock; the Cargo.toml requirement
           # (e.g. "0.90.14") may not change for semver-compatible patch bumps.
@@ -125,7 +140,7 @@ jobs:
       - name: Commit synchronized versions
         if: steps.release.outputs.c2pa_version != ''
         env:
-          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          BASE_REF: ${{ github.ref }}
           C2PA_VERSION: ${{ steps.release.outputs.c2pa_version }}
         run: |
           if git diff --quiet -- Cargo.toml Cargo.lock README.md lib/Cargo.toml; then
