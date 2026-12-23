@@ -11,7 +11,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.92.9"
+version = "0.92.10"
 
 [workspace.dependencies]
 anyhow = { version = "1.0.105", features = ["backtrace"] }
@@ -44,14 +44,14 @@ google-cloud-storage = "1.22.0"
 futures = "0.3.34"
 log = "0.4.35"
 tempfile = "3.27.0"
-tokio = { version = "1.54.2", features = [
+tokio = { version = "1.55.0", features = [
     "rt",
     "rt-multi-thread",
     "net",
     "macros",
     "io-util",
 ] }
-c2pa = { version = "0.92.9", features = [
+c2pa = { version = "0.92.10", features = [
     "add_thumbnails",
     "file_io",
     "fetch_remote_manifests",
